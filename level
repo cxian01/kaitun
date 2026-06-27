@@ -1,0 +1,794 @@
+getgenv().Config = {
+	["Auto Join Equipper"] = {
+		["Macro Equipper"] = {
+			["Enable"] = false
+		},
+		["Team Equipper"] = {
+			["Enable"] = false
+		}
+	},
+	["Gold Buyer"] = {
+		["Enable"] = false
+	},
+	["Dungeon Joiner"] = {
+		["Auto Join"] = false
+	},
+	["Stage Joiner"] = {
+		["Join Highest"] = false,
+		["Nightmare Mode"] = false,
+		["Auto Join"] = false,
+		["Join Lowest Clear"] = false
+	},
+	["Macros"] = {
+		["Macro Retry Limit"] = 0,
+		["Ignore Macro Timing"] = true,
+		["Play"] = false,
+		["Auto Equip"] = false,
+		["No Ignore Sell Timing"] = true
+	},
+	["Summer Event"] = {
+		["Summer Event Joiner"] = {
+			["Auto Type"] = "Farm Level",
+			["Auto Join"] = true,
+			["Auto Event"] = true
+		}
+	},
+	["Webhook"] = {
+		["Unit Summoned"] = false,
+		["Trait Rerolled"] = false,
+		["URL"] = "https://discord.com/api/webhooks/1510219290564104323/WFdkDkDl3tOPDy78cPl98DiJm9-Hp7l9pt-9Ra3s5vVHxK6rxQ73FYGMVhdZ5Mj2Cs8f",
+		["Match Restarted"] = true,
+		["Stage Finished"] = true,
+		["Stat Potential Rerolled"] = false,
+		["Unit Stat Potential"] = false
+	},
+	["Adventure Odyssey Joiner"] = {
+		["Auto Character Card"] = {
+			["Enabled"] = false,
+			["Prioritize"] = {
+				["Shinobi God (Infinite Dreams)"] = {
+					["Free Ascension"] = 12,
+					["Endless Ninjutsu"] = 11,
+					["Ninjutsu Payout"] = 1,
+					["Boundless Growth"] = 5,
+					["Afflicted Arrival"] = 10,
+					["Infinite Dream Slot"] = 2,
+					["Elite Claim"] = 6,
+					["Infinite Dream Stun"] = 9,
+					["Lone Shinobi"] = 3,
+					["Stacked Afflictions"] = 4,
+					["Layered Slumber"] = 7,
+					["Shared Ninjutsu"] = 8
+				},
+				["Iscanur (Pride)"] = {
+					["Everlasting Noon"] = 8,
+					["Scorching Presence"] = 1,
+					["Instant Noon"] = 3,
+					["Lion's Sin"] = 6,
+					["Burning Pride"] = 2,
+					["Sunlit Sacrifice"] = 12,
+					["Shield-Piercing Sun"] = 7,
+					["Opening Ultimate"] = 10,
+					["Unyielding Ultimate"] = 5,
+					["Peak Arrival"] = 9,
+					["Solar Expansion"] = 11,
+					["Double Hour"] = 4
+				},
+				["Manipulator (Spider)"] = {
+					["Webbed Affliction"] = 11,
+					["Bleed Multiplication"] = 10,
+					["Universal Vanity"] = 12,
+					["Bleed Out"] = 4,
+					["Amplified Affliction"] = 3,
+					["Hyper Tempo"] = 1,
+					["Piercing Toxins"] = 5,
+					["Endless Growth"] = 9,
+					["Compound Affliction"] = 7,
+					["Endless Web"] = 2,
+					["Crit Followup"] = 8,
+					["Multiplied Negativity"] = 6
+				},
+				["Rogita (Super 4)"] = {
+					["Blink Strike"] = 5,
+					["Teleport Payout"] = 1,
+					["Clone Evolution"] = 12,
+					["Extra Clones"] = 8,
+					["Training Grounds"] = 11,
+					["Efficient Fusion"] = 7,
+					["Limitless Active"] = 3,
+					["Mirrored Impact"] = 6,
+					["Wave Training"] = 2,
+					["Afterimage Warp"] = 10,
+					["Teleport Power-Up"] = 4,
+					["Clone Momentum"] = 9
+				},
+				["Song Jinwu and Igros"] = {
+					["Expanded Meter"] = 5,
+					["Elite Knight Ranks"] = 4,
+					["Mana Reclaim"] = 8,
+					["Boss-Room Legion"] = 11,
+					["Elite Momentum"] = 9,
+					["Duplicated Elite"] = 10,
+					["Elite Bounty"] = 2,
+					["Summoner's Arrival"] = 7,
+					["Growing Nuke"] = 3,
+					["Elite Shadow Assault"] = 6,
+					["Shadow Meter"] = 1,
+					["Total Meter Offering"] = 12
+				},
+				["Hellkiller (Slayer)"] = {
+					["Boss Slayer"] = 3,
+					["Auto Upgrader"] = 4,
+					["Tearing Strike"] = 11,
+					["Shotgun Specialist"] = 1,
+					["Killer Momentum"] = 5,
+					["Pure Power"] = 2,
+					["Infinite Hellwalker"] = 7,
+					["Co-op Shooting"] = 6,
+					["Echoing Wounds"] = 9,
+					["Fixed Speed"] = 8,
+					["Empty Magazine"] = 10
+				},
+				["Divalo (Requiem)"] = {
+					["Echoes of Erasure"] = 10,
+					["Counter Storm"] = 9,
+					["Echoed Erasure"] = 5,
+					["King's Court"] = 2,
+					["Erasure Reduced"] = 7,
+					["Rending Strikes"] = 8,
+					["Time Slowing"] = 3,
+					["Royal Court"] = 11,
+					["Inescapable Status"] = 12,
+					["Max Ascended"] = 1,
+					["Affliction Bonus"] = 6,
+					["Full Erasure"] = 4
+				},
+				["Regnaw (Rage)"] = {
+					["Escalating Fury"] = 12,
+					["Elite Conquest"] = 8,
+					["Nullifying Strike"] = 5,
+					["Placement Shockwave"] = 9,
+					["Shieldbreaker"] = 2,
+					["Critical Shockwave"] = 6,
+					["Rage Slots"] = 11,
+					["Rage Bounty"] = 1,
+					["Critical Rage"] = 3,
+					["All-Range Rage"] = 10,
+					["Rageful Arrival"] = 7,
+					["Monarch's Breakthrough"] = 4
+				},
+				["Elastic Captain (Cog 5th)"] = {
+					["Base Build"] = 2,
+					["Triple Strike"] = 6,
+					["Meter Compensation"] = 3,
+					["Meter Mastery"] = 7,
+					["Sun God Vitality"] = 9,
+					["Floor Power"] = 5,
+					["Global Reach"] = 8,
+					["Cog Multiplier"] = 4,
+					["Boss Promotion"] = 1,
+					["One True Captain"] = 10,
+					["Reduced Cooldowns"] = 11,
+					["Frenzied Sun God"] = 12
+				},
+				["Yomomata (Captain)"] = {
+					["Ascending Captain"] = 7,
+					["Shared Reaping"] = 6,
+					["Searing Pierce"] = 2,
+					["North's Pyre"] = 8,
+					["Burning to Bleed"] = 5,
+					["Twin Specters"] = 11,
+					["Takedown Spawn"] = 4,
+					["Endless South"] = 3,
+					["Lingering Burn"] = 9,
+					["Soul Continuation"] = 12,
+					["Eternal Bankai"] = 1,
+					["Intense Bankai"] = 10
+				}
+			}
+		},
+		["Character"] = "Shinobi God (Infinite Dreams)",
+		["Auto Join"] = false,
+		["Auto Basic Card"] = {
+			["Enabled"] = false,
+			["Prioritize"] = {
+				["Golden Age"] = 26,
+				["Luckcatcher"] = 28,
+				["Shop Cleaner"] = 32,
+				["Slayer Rounds"] = 7,
+				["Volatile Demise"] = 16,
+				["Cleansing Pool"] = 33,
+				["Limit Break"] = 25,
+				["Ambush"] = 5,
+				["Boxing Gloves"] = 4,
+				["Extended Duration"] = 12,
+				["Treasure Map Fragment"] = 13,
+				["Affinity"] = 20,
+				["True Strike"] = 31,
+				["Concussive Blast"] = 6,
+				["Serrated Tips"] = 2,
+				["Spoils of War"] = 30,
+				["Double Tap"] = 23,
+				["Delicate Flower"] = 22,
+				["Resource Overflow"] = 21,
+				["The Best Defense…"] = 19,
+				["Essence Collector"] = 24,
+				["Adrenaline Shot"] = 1,
+				["Painful Gains"] = 17,
+				["Infection"] = 9,
+				["Unstoppable Force"] = 29,
+				["Base Shield"] = 10,
+				["Military Training"] = 8,
+				["Numbing Agent"] = 18,
+				["Precision Optics"] = 3,
+				["Potent Toxins"] = 15,
+				["Battle Frenzy"] = 11,
+				["Quick Charge"] = 14,
+				["Crippling Field"] = 27
+			}
+		},
+		["Auto Stitches Shop"] = {
+			["Buy Basic Card"] = {
+				["Golden Age"] = true,
+				["Luckcatcher"] = true,
+				["Shop Cleaner"] = true,
+				["Slayer Rounds"] = false,
+				["Volatile Demise"] = false,
+				["Cleansing Pool"] = true,
+				["Limit Break"] = true,
+				["Ambush"] = false,
+				["Boxing Gloves"] = false,
+				["Extended Duration"] = false,
+				["Treasure Map Fragment"] = false,
+				["Affinity"] = true,
+				["True Strike"] = true,
+				["Concussive Blast"] = false,
+				["Serrated Tips"] = false,
+				["Spoils of War"] = true,
+				["Double Tap"] = true,
+				["Delicate Flower"] = true,
+				["Resource Overflow"] = true,
+				["The Best Defense…"] = true,
+				["Essence Collector"] = true,
+				["Adrenaline Shot"] = false,
+				["Painful Gains"] = false,
+				["Infection"] = false,
+				["Unstoppable Force"] = true,
+				["Base Shield"] = false,
+				["Military Training"] = false,
+				["Numbing Agent"] = false,
+				["Precision Optics"] = false,
+				["Potent Toxins"] = false,
+				["Battle Frenzy"] = false,
+				["Quick Charge"] = false,
+				["Crippling Field"] = true
+			},
+			["Buy Unit Memoria"] = {
+				["The Beast King"] = false,
+				["Water Goddess's Cheer"] = false,
+				["Enthusiastic Walks"] = false,
+				["Armored Mage's Day Off"] = false,
+				["Unlikely Doctor"] = false,
+				["Messenger of Destruction"] = false,
+				["Tough Bunny"] = false,
+				["Range Boost I"] = false,
+				["Empty Reflections"] = false,
+				["Golden Obsessions"] = false,
+				["Death, Resurrected"] = false,
+				["One Above All"] = false,
+				["Drops of Serenity"] = false,
+				["Frozen Admiral"] = false,
+				["Power Surge"] = false,
+				["Artist's Blessing"] = false,
+				["Peak of Shinobi"] = false,
+				["Bond of Master and Disciple"] = false,
+				["POWAHH!!!"] = false,
+				["Late Night Shift"] = false,
+				["Company Captain's Presence"] = false,
+				["Regretful Past"] = false,
+				["Devoted Dedication"] = false,
+				["King of the Trash"] = false,
+				["Young Entrepreneur"] = false,
+				["Shall Know Pain"] = false,
+				["A Father's Sacrifice"] = false,
+				["Anger vs Discipline"] = false,
+				["He Laughed"] = false,
+				["Destroyer of Worlds"] = false,
+				["Damage Boost I"] = false,
+				["Sinful Priest"] = false,
+				["Lifeforce Absorption"] = false,
+				["Lord of the Fairies"] = false,
+				["Speed Boost I"] = false,
+				["Master of Toads"] = false,
+				["Along Came a Spider"] = false,
+				["Deceptive Innocence"] = false,
+				["Ice Queen's Rest"] = false,
+				["Hellfire"] = false,
+				["Shackled Sight"] = false,
+				["DoT Amplifier"] = false,
+				["Battle of the Strongest"] = false,
+				["Revenge of the Cursed One"] = false,
+				["Gambling Fanatic"] = false,
+				["Blazing Inferno"] = false,
+				["Ultimate Deceiver"] = false,
+				["Purveyor of Peace"] = false,
+				["Snip Snip"] = false,
+				["The True Savior"] = false,
+				["Trust of Others"] = false,
+				["Perpetual Motion"] = false,
+				["All I've Got"] = false,
+				["Scrap Metal Master"] = false,
+				["Goddess of Spring"] = false
+			},
+			["Buy Unit Trait"] = {
+				["Fortune"] = false,
+				["Monarch"] = false,
+				["Solar"] = false,
+				["Range"] = false,
+				["Scholar"] = false,
+				["Vigor"] = false,
+				["Marksman"] = false,
+				["Swift"] = false,
+				["Prodigy"] = false,
+				["Deadeye"] = false,
+				["Blitz"] = false,
+				["Ethereal"] = false
+			},
+			["Enabled"] = false,
+			["Buy Starter Card"] = {
+				["Full Deck"] = true,
+				["Memorized"] = true,
+				["Gold Thread"] = true,
+				["Flight"] = true,
+				["Handpicked"] = true,
+				["Chosen One"] = true,
+				["Hoarder"] = true,
+				["Power Trip"] = true,
+				["Jack Pot"] = true,
+				["High Value"] = true,
+				["Treasure Hunter"] = true,
+				["I'm Familiar"] = true,
+				["Abundance"] = true,
+				["Not Basic"] = true
+			}
+		},
+		["Auto Choose Unit Reward"] = false,
+		["Auto Buy Itches"] = false,
+		["Auto Route Atlas"] = {
+			["Second Prioritize Floor"] = 50,
+			["Enabled"] = false,
+			["Second Floor Prioritize"] = {
+				["Elite"] = 1,
+				["Treasure"] = 4,
+				["Battle"] = 2,
+				["Boss"] = 5,
+				["Shop"] = 3
+			},
+			["Floor Prioritize"] = {
+				["Elite"] = 2,
+				["Treasure"] = 4,
+				["Battle"] = 1,
+				["Boss"] = 5,
+				["Shop"] = 3
+			}
+		}
+	},
+	["Legend Stage Joiner"] = {
+		["Auto Join"] = false
+	},
+	["Trait Reroller"] = {
+		["Enable"] = false
+	},
+	["Odyssey Joiner"] = {
+		["Second Team"] = 2,
+		["Auto Join"] = false,
+		["First Team"] = 1,
+		["Intensity"] = 200,
+		["Cash Out Floor"] = 5
+	},
+	["Summer Portal Joiner"] = {
+		["Tier Cap"] = 10,
+		["Auto Next"] = false,
+		["Ignore Modifier"] = {
+			["Strong"] = false,
+			["Drowsy"] = false,
+			["Regen"] = false,
+			["Fast"] = false,
+			["Revitalize"] = false,
+			["Champions"] = false,
+			["Exploding"] = false,
+			["Dodge"] = false,
+			["Shielded"] = false,
+			["Immunity"] = false,
+			["Quake"] = false,
+			["Thrice"] = false
+		},
+		["Portal Reward Picker"] = {
+			["Enable"] = false,
+			["Ignore Modifier"] = {
+				["Strong"] = false,
+				["Drowsy"] = false,
+				["Regen"] = false,
+				["Fast"] = false,
+				["Revitalize"] = false,
+				["Champions"] = false,
+				["Exploding"] = false,
+				["Dodge"] = false,
+				["Shielded"] = false,
+				["Immunity"] = false,
+				["Quake"] = false,
+				["Thrice"] = false
+			}
+		},
+		["Join Secret"] = false,
+		["Auto Join"] = false
+	},
+	["Claimer"] = {
+		["Auto Claim Milestone"] = true,
+		["Auto Claim Quest"] = true,
+		["Auto Claim Collection Milestone"] = true,
+		["Auto Claim Daily Reward"] = true,
+		["Auto Claim Achievement"] = true,
+		["Auto Claim Collection"] = true,
+		["Auto Claim Enemy Index"] = true,
+		["Auto Claim Battle Pass"] = false
+	},
+	["Gameplay"] = {
+		["Double Dungeon"] = {
+			["Auto Statue"] = false,
+			["Leave Extra Money"] = 5000,
+			["Upgrade Amount"] = 0
+		},
+		["Saber Event"] = {
+			["Servant"] = "Berserker",
+			["Auto Select Servant"] = false
+		},
+		["Steel Ball Run"] = {
+			["Collect Steel Ball"] = false
+		},
+		["Random Sacrifice Domain"] = {
+			["Sell Units on Event"] = false
+		},
+		["Edge of Heaven"] = {
+			["Auto Join Lfelt Portal"] = false,
+			["Pause instead of Joining"] = false
+		},
+		["Auto Skip Wave"] = {
+			["Enable"] = false,
+			["Stop Skip Stage Type"] = {
+				["Odyssey"] = true,
+				["Challenge"] = true,
+				["Portal"] = true,
+				["Worldline"] = true,
+				["Legend Stage"] = true,
+				["BossEvent"] = true,
+				["Dungeon"] = true,
+				["Infinite"] = true,
+				["Rift"] = true,
+				["Raid"] = true,
+				["Story"] = true
+			},
+			["Stop at Wave"] = 0
+		},
+		["Auto Restart"] = {
+			["Enable"] = false,
+			["Wave"] = 10,
+			["Stage Type"] = {
+				["Odyssey"] = true,
+				["Challenge"] = true,
+				["Portal"] = true,
+				["Worldline"] = true,
+				["Legend Stage"] = true,
+				["BossEvent"] = true,
+				["Dungeon"] = true,
+				["Infinite"] = true,
+				["Rift"] = true,
+				["Raid"] = true,
+				["Story"] = true
+			}
+		},
+		["Frozen Volcano"] = {
+			["Sell Placed Friezo Unit"] = false,
+			["Auto Friezo"] = false,
+			["Leave Extra Money"] = 5000,
+			["Auto Save Brolzi"] = false,
+			["Upgrade Amount"] = 0
+		},
+		["Auto Sell"] = {
+			["Auto Sell Farm"] = {
+				["Enable"] = false,
+				["Wave"] = 1,
+				["Stage Type"] = {
+					["Odyssey"] = true,
+					["Challenge"] = true,
+					["Portal"] = true,
+					["Worldline"] = true,
+					["Legend Stage"] = true,
+					["BossEvent"] = true,
+					["Dungeon"] = true,
+					["Infinite"] = true,
+					["Rift"] = true,
+					["Raid"] = true,
+					["Story"] = true
+				}
+			},
+			["Auto Sell Unit"] = {
+				["Enable"] = false,
+				["Wave"] = 1,
+				["Stage Type"] = {
+					["Odyssey"] = true,
+					["Challenge"] = true,
+					["Portal"] = true,
+					["Worldline"] = true,
+					["Legend Stage"] = true,
+					["BossEvent"] = true,
+					["Dungeon"] = true,
+					["Infinite"] = true,
+					["Rift"] = true,
+					["Raid"] = true,
+					["Story"] = true
+				}
+			}
+		},
+		["Occult Hunt"] = {
+			["Collect Talisman"] = false,
+			["Use All Talisman"] = {
+				["Enable"] = false,
+				["Wave"] = 1
+			},
+			["Use Talisman on Crab"] = false
+		},
+		["Shibuya Station"] = {
+			["Auto Mohato"] = false,
+			["Leave Extra Money"] = 5000,
+			["Upgrade Amount"] = 0
+		},
+		["Ruined City"] = {
+			["Use Mount to Travel"] = true,
+			["Active Tower"] = false,
+			["Unhandcuff"] = false
+		},
+		["Auto Vote Start"] = false,
+		["Auto Ability"] = {
+			["Song Jinwu and Igros"] = {
+				["Auto Shadow"] = {
+					["Enable"] = false,
+					["Order"] = {
+						["Steel"] = 2,
+						["Belu"] = 4,
+						["Healer"] = 3,
+						["Bear"] = 1
+					}
+				}
+			},
+			["Tempest Pirate (Navigator)"] = {
+				["Auto Dig Chest"] = false
+			},
+			["Hellkiller (Slayer)"] = {
+				["Disable First Person"] = false,
+				["Auto Shoot"] = false
+			},
+			["Iscanur (Pride)"] = {
+				["Burn Units"] = {
+					["Enable"] = false,
+					["Slots"] = {
+						["1"] = false,
+						["3"] = false,
+						["2"] = false,
+						["5"] = false,
+						["4"] = false,
+						["6"] = false
+					},
+					["Stage Type"] = {
+						["Odyssey"] = true,
+						["Challenge"] = true,
+						["Portal"] = true,
+						["Worldline"] = true,
+						["Legend Stage"] = true,
+						["BossEvent"] = true,
+						["Dungeon"] = true,
+						["Infinite"] = true,
+						["Rift"] = true,
+						["Raid"] = true,
+						["Story"] = true
+					}
+				},
+				["Ultimate"] = {
+					["Enable"] = false
+				}
+			},
+			["Koguro (Unsealed)"] = {
+				["Elemental Dimensions"] = {
+					["Enable"] = false,
+					["Order"] = {
+						["Fire"] = 1,
+						["Sand"] = 3,
+						["Ice"] = 2
+					}
+				}
+			},
+			["God (Standless)"] = {
+				["Reality Rewrite"] = {
+					["Enable"] = false,
+					["Status Effect"] = "Slow"
+				}
+			},
+			["Auto Use Ability"] = false,
+			["Skele King (Rock)"] = {
+				["Auto Guitar"] = {
+					["Auto King of String"] = false,
+					["Perfect Chance"] = 90,
+					["Enable"] = false
+				}
+			}
+		},
+		["Ant Island"] = {
+			["Auto Plug Ant Tunnel"] = false
+		},
+		["Auto Ingame Auto Play"] = {
+			["Enable"] = false,
+			["Enable Auto Play Stage Type"] = {
+				["Odyssey"] = true,
+				["Challenge"] = true,
+				["Portal"] = true,
+				["Worldline"] = true,
+				["Legend Stage"] = true,
+				["BossEvent"] = true,
+				["Dungeon"] = true,
+				["Infinite"] = true,
+				["Rift"] = true,
+				["Raid"] = true,
+				["Story"] = true
+			}
+		},
+		["Martial Island"] = {
+			["Auto Join God Portal"] = false,
+			["Collect Rotara Earring"] = false,
+			["Pause instead of Joining"] = false,
+			["Restart if no Rotara Earring"] = false
+		}
+	},
+	["Daily Challenge Joiner"] = {
+		["Auto Join"] = false
+	},
+	["Misc"] = {
+		["Auto Open Gift Boxes"] = false,
+		["Right Click Move"] = false,
+		["Max Camera Zoom"] = 40,
+		["Auto Delete Portal"] = {
+			["Enable"] = false,
+			["Fall Portal"] = 500,
+			["Summer Portal"] = 500,
+			["Spring Portal"] = 500
+		},
+		["Redeem Code"] = false,
+		["Right Click Teleport"] = false
+	},
+	["Summoner"] = {
+		["Teleport Lobby new Banner"] = false,
+		["Unselect if Summoned"] = false,
+		["Auto Summon Special"] = false,
+		["Auto Summon Spring Memoria"] = false,
+		["Auto Summon Selection"] = false,
+		["Auto Summon Spring"] = false,
+		["Delete Shiny Rarity"] = {
+			["Legendary"] = false,
+			["Mythic"] = false,
+			["Exclusive"] = false,
+			["Epic"] = false,
+			["Rare"] = false
+		}
+	},
+	["Unit Deleter"] = {
+		["Enable"] = false,
+		["Rarity"] = {
+			["Epic"] = false,
+			["Legendary"] = false,
+			["Rare"] = false
+		}
+	},
+	["Worldline Joiner"] = {
+		["Auto Join"] = false
+	},
+	["Modifier"] = {
+		["Restart Modifier"] = {
+			["Enable"] = false,
+			["Stage Type"] = {
+				["Odyssey"] = true,
+				["Challenge"] = true,
+				["Portal"] = true,
+				["Worldline"] = true,
+				["Legend Stage"] = true,
+				["BossEvent"] = true,
+				["Dungeon"] = true,
+				["Infinite"] = true,
+				["Rift"] = true,
+				["Raid"] = true,
+				["Story"] = true
+			},
+			["Modifier"] = {
+				["Tyrant Destroyer"] = false,
+				["Warding off Evil"] = false,
+				["Champions"] = false,
+				["Tyrant Arrives"] = false,
+				["High Class"] = false,
+				["Dodge"] = false,
+				["Fisticuffs"] = false,
+				["Limit Break"] = false,
+				["Lifeline"] = false,
+				["Exterminator"] = false,
+				["Sphere Finder"] = false,
+				["Immunity"] = false,
+				["Quake"] = false,
+				["Drowsy"] = false,
+				["No Trait No Problem"] = false,
+				["King's Burden"] = false,
+				["Money Surge"] = false
+			}
+		},
+		["Auto Modifier"] = {
+			["Prioritize"] = {
+				["Tyrant Destroyer"] = 30,
+				["Range"] = 18,
+				["Planning Ahead"] = 15,
+				["Tyrant Arrives"] = 33,
+				["Exploding"] = 2,
+				["Immunity"] = 11,
+				["Harvest"] = 17,
+				["Lifeline"] = 29,
+				["Regen"] = 7,
+				["Press It"] = 14,
+				["Shielded"] = 5,
+				["Cooldown"] = 19,
+				["Money Surge"] = 26,
+				["Strong"] = 3,
+				["Thrice"] = 4,
+				["Warding off Evil"] = 24,
+				["Quake"] = 9,
+				["Fast"] = 1,
+				["Dodge"] = 10,
+				["Fisticuffs"] = 25,
+				["Exterminator"] = 28,
+				["No Trait No Problem"] = 23,
+				["Uncommon Loot"] = 22,
+				["Limit Break"] = 34,
+				["King's Burden"] = 27,
+				["Damage"] = 20,
+				["Common Loot"] = 21,
+				["Champions"] = 12,
+				["Revitalize"] = 6,
+				["High Class"] = 32,
+				["Drowsy"] = 8,
+				["Precise Attack"] = 13,
+				["Slayer"] = 16,
+				["Sphere Finder"] = 31
+			},
+			["Enable"] = false
+		}
+	},
+	["Performance"] = {
+		["Delete Map"] = true,
+		["Boost FPS"] = true,
+		["Black Screen"] = false,
+		["Delete Entities"] = true
+	},
+	["Match Finished"] = {
+		["Auto Return Lobby"] = false,
+		["Auto Next"] = false,
+		["Replay Amount"] = 0,
+		["Return Lobby Failsafe"] = true,
+		["Auto Replay"] = true
+	},
+	["Crafter"] = {
+		["Enable"] = false,
+		["Teleport Lobby full Essence"] = false,
+		["Essence Stone"] = {
+			["Pink Essence Stone"] = true,
+			["Blue Essence Stone"] = true,
+			["Red Essence Stone"] = true,
+			["Yellow Essence Stone"] = true,
+			["Purple Essence Stone"] = true
+		},
+		["Essence Stone Limit"] = {
+			["Pink Essence Stone"] = 50,
+			["Blue Essence Stone"] = 5
