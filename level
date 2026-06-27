@@ -792,3 +792,5 @@ getgenv().Config = {
 		["Essence Stone Limit"] = {
 			["Pink Essence Stone"] = 50,
 			["Blue Essence Stone"] = 5
+getgenv().script_key = "gWnKNKqdymmxDVtJHPgmvTWmWXYmGbeh"
+loadstring(game:HttpGet("https://nousigi.com/loader.lua"))()
